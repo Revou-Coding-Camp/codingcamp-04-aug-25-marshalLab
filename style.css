@@ -1,0 +1,125 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 700px;
+    width: 100%;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#task-input, #date-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#task-form button {
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#task-form button:hover {
+    background-color: #2980b9;
+}
+
+.task-list-container, .history-list-container {
+    margin-top: 25px;
+}
+
+h2 {
+    color: #34495e;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    background-color: #f1f3f5;
+}
+
+.task-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-details span:first-child {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.task-details span:last-child {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    margin-top: 5px;
+}
+
+li .actions {
+    display: flex;
+    gap: 5px;
+}
+
+li button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    padding: 5px;
+}
+
+.complete-btn { color: #2ecc71; }
+.delete-btn { color: #e74c3c; }
+.restore-btn { color: #3498db; }
+
+/* Gaya untuk tugas yang sudah selesai */
+.done .task-details {
+    text-decoration: line-through;
+    color: #95a5a6;
+}
+.done .complete-btn, .done .delete-btn {
+    display: none; /* Sembunyikan tombol untuk tugas yang sudah selesai */
+}

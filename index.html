@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Web Application by alfan zulaizil,marshallab</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>To-Do List</h1>
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Masukkan tugas..." required>
+            <input type="date" id="date-input" required>
+            <button type="submit">Tambah</button>
+        </form>
+
+        <div class="task-list-container">
+            <h2>Daftar Tugas</h2>
+            <ul id="current-tasks">
+                </ul>
+        </div>
+        
+        <div class="history-list-container">
+            <h2>Riwayat Tugas Selesai</h2>
+            <ul id="history-tasks">
+                </ul>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
